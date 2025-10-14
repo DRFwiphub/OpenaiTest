@@ -1,0 +1,25 @@
+{
+  "name": "openaitest",
+  "version": "1.0.0",
+  "description": "adding a chatGPT element to a website",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "dev": "node script.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DRFwiphub/OpenaiTest.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DRFwiphub/OpenaiTest/issues"
+  },
+  "homepage": "https://github.com/DRFwiphub/OpenaiTest#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "openai": "^6.3.0"
+  }
+}
